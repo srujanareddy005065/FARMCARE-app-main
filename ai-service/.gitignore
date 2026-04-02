@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+
+# HuggingFace model cache — all formats
+models/models--*/
+models/*.json
+models/*.bin
+models/*.safetensors
+models/*.msgpack
+models/version.txt

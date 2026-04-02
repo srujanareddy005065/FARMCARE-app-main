@@ -1,0 +1,40 @@
+# Claude / AI-assisted dev — never commit
+CLAUDE.md
+docs/
+logs/
+
+# Node / frontend
+**/node_modules/
+**/dist/
+**/build/
+**/.next/
+**/.nuxt/
+**/.svelte-kit/
+**/.vite/
+**/.turbo/
+**/.parcel-cache/
+**/.eslintcache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Python / backend / ai-service
+**/__pycache__/
+**/*.py[cod]
+**/*.pyd
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.coverage
+**/htmlcov/
+**/venv/
+**/.venv/
+
+# Environment / secrets (keep templates like .env.example if you have them)
+**/.env
+**/.env.*
+
+# OS
+.DS_Store
+Thumbs.db
